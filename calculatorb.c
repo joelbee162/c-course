@@ -12,7 +12,7 @@ int main(){
     printf("\nselect an operator (+,-,/*): ");
     scanf("%s",&operator);
 
-    printf("\nenter the second number: ");
+    printf("enter the second number: ");
     scanf("%lf",&digit_2);
 
     switch(operator){
